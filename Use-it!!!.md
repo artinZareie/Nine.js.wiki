@@ -31,9 +31,13 @@ we will see this to cosnole:
 `30
 ************************************************
 +----------+------------+
+
 | name:    | Artin      |
+
 |----------+------------|
+
 | age:     | 15         |
+
 +----------+------------+`
 
 and let's compare ‍‍‍‍`user.getSate()` with this table:
@@ -41,7 +45,11 @@ and let's compare ‍‍‍‍`user.getSate()` with this table:
 `user.getSate()`
 
 `+----------+------------+
+
 | name:    | Artin      |
+
 |----------+------------|
+
 | age:     | 15         |
+
 +----------+------------+`
