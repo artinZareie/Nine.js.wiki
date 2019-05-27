@@ -23,5 +23,8 @@ Actually, `NINE.statefulObject(initalState: Object)` is its constructor.
 * `_callListeners()`
 * `setState(state: Object)`
 * `getState()`
+* `deavtivate(name: string)`
+* `activate(name: string)`
+* `removeListener(name: string)`
 
 > NOTICE: don't call childs with unserscore suffix.
