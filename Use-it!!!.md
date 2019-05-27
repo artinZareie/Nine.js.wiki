@@ -28,7 +28,8 @@ user.setState({
 
 we will see this to cosnole:
 
-`30
+`
+30
 ************************************************
 +----------+------------+
 
@@ -38,13 +39,15 @@ we will see this to cosnole:
 
 | age:     | 15         |
 
-+----------+------------+`
++----------+------------+
+`
 
 and let's compare ‍‍‍‍`user.getSate()` with this table:
 
 `user.getSate()`
 
-`+----------+------------+
+`
++----------+------------+
 
 | name:    | Artin      |
 
@@ -52,4 +55,5 @@ and let's compare ‍‍‍‍`user.getSate()` with this table:
 
 | age:     | 15         |
 
-+----------+------------+`
++----------+------------+
+`
