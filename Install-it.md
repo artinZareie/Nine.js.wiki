@@ -9,7 +9,7 @@ Now, Let's make a new object
 ***********************************************
 
 copy this line of code to make an nine stateful object: 
-`var statefulObject = new NINE.statefulObject({
+`var statefulObject = new NINE.StatefulObject({
             name: 'Artin',
             age: 14
         });`
