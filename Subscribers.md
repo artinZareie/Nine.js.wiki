@@ -77,3 +77,10 @@ document.body.innerHTML = "<!--Some Elements-->";
 subscriber.unsubscribe();
 `
 This way is too useful for spa apps, when you want to stop subscribing in a specified time.
+
+## And You can re-subscribe a var
+Example:
+
+`subscriber.subscribe();`
+
+it is not useful but you may use it.
