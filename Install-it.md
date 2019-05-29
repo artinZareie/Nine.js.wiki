@@ -13,7 +13,7 @@ copy this line of code to make an nine stateful object:
             name: 'Artin',
             age: 14
         });`
-Actually, `NINE.statefulObject(initalState: Object)` is its constructor.
+Actually, `NINE.StatefulObject(initalState: Object)` is its constructor.
 
 > This will return a new object that has these childs: 
 * `_state: object`
@@ -28,3 +28,10 @@ Actually, `NINE.statefulObject(initalState: Object)` is its constructor.
 * `removeListener(name: string)`
 
 > NOTICE: don't call childs with unserscore suffix.
+
+> And NINE.Subscriber (This is another constructor you can read everything about it [here](https://github.com/artinZareie/Nine.js/wiki/Subscribers)) will return :
+
+* `last_value: any`
+* `_subscription: bool`
+* `unsubscribe()`
+* `subscribe()`
