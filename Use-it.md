@@ -1,8 +1,8 @@
 # Use this library ...
 
-## first, make a new NINE.statefulObject
+## first, make a new NINE.StatefulObject
 `
-var user = new NINE.statefulObject({
+var user = new NINE.StatefulObject({
     name: "artin",
     age: 14
 });
